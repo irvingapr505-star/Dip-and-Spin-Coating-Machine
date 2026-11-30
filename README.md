@@ -6,6 +6,8 @@ Developed by **Irving Alejandro Pérez Roque** at the Faculty of Mechanical and 
 
 [Project demonstration (YouTube)](https://youtu.be/cTqri8dm-BA)
 
+- [Additional Machine Demonstration (YouTube)](https://youtube.com/shorts/Ae6yue6FPyg)
+
 | Completed prototype with internal LED lighting | Assembled benchtop machine |
 | :---: | :---: |
 | <img src="images/prototype-illuminated.jpg" alt="Completed prototype with internal LED lighting" width="350"> | <img src="images/prototype-desktop.jpg" alt="Assembled benchtop machine" width="350"> |
